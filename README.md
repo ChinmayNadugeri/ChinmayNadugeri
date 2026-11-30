@@ -7,8 +7,8 @@ Building reliable applications, developing backend systems, and exploring intell
 📍 Bengaluru, India · Open to Software Engineering Opportunities
 
 [![GitHub](https://img.shields.io/badge/GitHub-ChinmayNadugeri-181717?style=for-the-badge&logo=github)](https://github.com/ChinmayNadugeri)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Chinmay)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/chinmay-nadugeri-8a18ba2b5)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Chinmay_r_n/)
 
 ---
 
@@ -53,7 +53,7 @@ I'm a Software Engineer with a background in Artificial Intelligence and Machine
 
 ## 💼 Experience
 
-### Full Stack Developer Intern | Lama Code Technologies
+### Full Stack Developer  | Lama Code Technologies
 *February 2026 – May 2026*
 
 - Developed and maintained application modules using Go, JavaScript, React.js and MySQL.
@@ -114,9 +114,9 @@ I'm a Software Engineer with a background in Artificial Intelligence and Machine
 
 I'm always interested in connecting with developers, collaborating on projects and exploring software engineering opportunities.
 
-- 💼 LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/chinmay-nadugeri-8a18ba2b5)
 - 💻 GitHub: [ChinmayNadugeri](https://github.com/ChinmayNadugeri)
-- 🧩 LeetCode: [Chinmay](https://leetcode.com/Chinmay)
+- 🧩 LeetCode: [Chinmay](https://leetcode.com/u/Chinmay_r_n/)
 - 📧 Email: chinmaynadugeri@gmail.com
 
 ---
